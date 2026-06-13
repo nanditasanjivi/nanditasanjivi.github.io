@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandita Sanjivi – Data Engineer & Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">NS</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="btn-nav">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-tag">Data Engineer · Data Scientist · ML Engineer</p>
+      <h1>Hi, I'm <span class="accent">Nandita Sanjivi</span></h1>
+      <p class="hero-sub">
+        I build scalable data pipelines, ML systems, and analytics infrastructure that turn raw data into real decisions — most recently at <strong>Meta Platforms</strong>.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="blob"></div>
+      <div class="code-card">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="kw">def</span> <span class="fn">build_pipeline</span>(data):
+    <span class="cm"># Transform → Model → Insight</span>
+    clean  = spark.transform(data)
+    model  = pytorch.train(clean)
+    <span class="kw">return</span> model.predict(clean)
+
+<span class="fn">build_pipeline</span>(world_data)</code></pre>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">&#8595;</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a Data Engineer & Data Scientist with an MS in Data Science from <strong>UC San Diego</strong> and a background in Electronics & Instrumentation Engineering.</p>
+          <p>At <strong>Meta Platforms</strong>, I drove 2.5× product growth in Fintech consumer payment experiences across Messenger, Instagram, and WhatsApp in 20+ countries — building production-grade SQL, Hive, Python, and Spark pipelines, semantic data models, and executive dashboards tracking $130M+ in payment value.</p>
+          <p>I'm passionate about the full stack of data: from ingestion and ETL to ML models, computer vision, and LLM systems. Outside work I lead as Vice President of the Data Science Graduate Association and contribute to IEEE and ISA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3>Data Engineer</h3>
+                <p class="company">Meta Platforms, Inc</p>
+              </div>
+              <span class="date">Aug 2025 – May 2026</span>
+            </div>
+            <p class="location">Menlo Park, CA</p>
+            <ul>
+              <li>Drove 2.5× product growth in Meta Fintech consumer payment experiences across Messenger, Instagram, and WhatsApp in 20+ countries by building scalable SQL, Hive, Python, and Spark data pipelines and Tableau dashboards supporting $130M+ in transaction payment value analysis.</li>
+              <li>Improved product analytics visibility by developing end-to-end analytics infrastructure, semantic data models, production-grade datasets, and executive dashboards to track product performance globally.</li>
+              <li>Expanded ownership into product analytics, evaluation workflows, and data science — delivering growth analyses and actionable insights that informed product strategy and scaled consumer payment adoption internationally.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">SQL</span><span class="tag">Hive</span><span class="tag">Python</span><span class="tag">Spark</span><span class="tag">Tableau</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3>Data Science Research Assistant</h3>
+                <p class="company">Wu Tsai Human Performance Alliance, UC San Diego</p>
+              </div>
+              <span class="date">May 2024 – Jun 2025</span>
+            </div>
+            <p class="location">San Diego, CA</p>
+            <ul>
+              <li>Developed a SOTA markerless 2D pose estimation model using PyTorch and HRNet — 96% accuracy via transfer learning, multi-scale feature extraction, and CUDA-accelerated training.</li>
+              <li>Designed a scalable ETL pipeline for large-scale baseball video data integrating OpenPose, MMPose, and Apache Spark for low-latency kinematic insight extraction.</li>
+              <li>Built a STAR schema data model and PowerBI dashboards delivering actionable performance insights to coaching staff and sports scientists.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">PyTorch</span><span class="tag">HRNet</span><span class="tag">Apache Spark</span><span class="tag">Power BI</span><span class="tag">CUDA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3>Research Assistant – Data Engineer</h3>
+                <p class="company">UC San Diego – Khosla Lab</p>
+              </div>
+              <span class="date">Apr 2024 – Oct 2024</span>
+            </div>
+            <p class="location">San Diego, CA</p>
+            <ul>
+              <li>Designed and optimized scalable ETL pipelines to process high-dimensional embeddings from LLMs (GPT, BERT, Mixtral), applying cosine similarity, t-SNE, and PCA for representation analysis.</li>
+              <li>Built distributed data processing systems leveraging AWS, GCP, multi-threading, and GPU acceleration for real-time LLM embedding analysis using PyTorch, TensorFlow, and Scikit-Learn.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">LLMs</span><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3>Student Research Assistant</h3>
+                <p class="company">Anna University</p>
+              </div>
+              <span class="date">Sep 2022 – Sep 2023</span>
+            </div>
+            <p class="location">Chennai, India</p>
+            <ul>
+              <li>Evaluated diverse LLMs paired with deep learning techniques for an NLP research project, achieving a 15.7% improvement in emotion-based data processing efficiency.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">NLP</span><span class="tag">LLMs</span><span class="tag">Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon">🧠</div>
+          <h3>Evaluating Causal Reasoning in LLMs</h3>
+          <p>Implemented the CAUSALCoT strategy using the CLADDER dataset to enhance GPT-4's causal reasoning, achieving a 6.86% accuracy improvement (62.03% → 68.89%) and outperforming GPT-3.5 and Mixtral across all reasoning rungs.</p>
+          <div class="tag-row">
+            <span class="tag">GPT-4</span><span class="tag">CAUSALCoT</span><span class="tag">LLMs</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🗺️</div>
+          <h3>Geospatial Intelligence: California Infrastructure Analytics</h3>
+          <p>Designed a high-performance geospatial pipeline processing 500K+ road network nodes using Neo4j, MongoDB, and PostgreSQL on AWS — reducing query times by 40%. Built a FastAPI RESTful service with GNNs, Kafka, and Spark Streaming for real-time infrastructure stress analysis.</p>
+          <div class="tag-row">
+            <span class="tag">Neo4j</span><span class="tag">Kafka</span><span class="tag">FastAPI</span><span class="tag">AWS</span><span class="tag">GNNs</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🎨</div>
+          <h3>Data-Driven Image Synthesis: Optimizing GANs</h3>
+          <p>Architected and trained a GAN to produce 9,500 high-fidelity Monet-style images, evaluated using MiFID (Memorization-informed Fréchet Inception Distance) to demonstrate strong perceptual realism and artistic fidelity.</p>
+          <div class="tag-row">
+            <span class="tag">GANs</span><span class="tag">PyTorch</span><span class="tag">Computer Vision</span><span class="tag">MiFID</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🏠</div>
+          <h3>SF Housing Insights: Open Data Streaming</h3>
+          <p>Optimized real-time data streaming reducing latency 30% via Apache Airflow and Amazon S3 orchestration. Designed a STAR schema in Amazon RDS cutting retrieval times by 40%; deployed Metabase dashboards increasing stakeholder engagement by 50%.</p>
+          <div class="tag-row">
+            <span class="tag">Airflow</span><span class="tag">AWS S3</span><span class="tag">PostgreSQL</span><span class="tag">Metabase</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🔋</div>
+          <h3>ML-Based Control of Magnetic Levitation System</h3>
+          <p>Developed a Neural Network Model Predictive Controller (NN-MPC) for real-time voltage regulation in a MagLev system, improving stabilization accuracy by 15% over PID controllers. Implemented Kalman Filters and LSTM-based state estimation deployed on Raspberry Pi 4 and STM32.</p>
+          <div class="tag-row">
+            <span class="tag">LSTM</span><span class="tag">Kalman Filter</span><span class="tag">Raspberry Pi</span><span class="tag">MPC</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🚗</div>
+          <h3>Indian License Plate Recognition (ALPR)</h3>
+          <p>Developed a real-time ALPR system using YOLOv5 (detection) and CRNN (OCR), achieving 95% accuracy under low-light and occluded conditions. Deployed TensorFlow Lite on Android reducing inference time by 40% for edge AI execution.</p>
+          <div class="tag-row">
+            <span class="tag">YOLOv5</span><span class="tag">CRNN</span><span class="tag">TFLite</span><span class="tag">OpenCV</span><span class="tag">Edge AI</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">⚡</div>
+          <h3>AI-Driven Failure Analysis for Power Transformers</h3>
+          <p>Built an ML-powered failure classification system using XGBoost, SVM, and Temporal Fusion Transformers, improving failure prediction accuracy by 20% from IoT sensor data. Applied Wavelet Transform, PCA, and SHAP for feature engineering, reducing false alarms by 30%.</p>
+          <div class="tag-row">
+            <span class="tag">XGBoost</span><span class="tag">TFT</span><span class="tag">SHAP</span><span class="tag">IoT</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🏭</div>
+          <h3>Edge-to-Cloud Pipeline for Industrial IoT Sensors</h3>
+          <p>Built a real-time streaming pipeline using Apache Kafka, Spark Streaming, and Delta Lake for pH/conductivity sensor data. Designed an optimized data architecture using B-Trees and HashMaps with Parquet format conversion, reducing query execution time by 75%.</p>
+          <div class="tag-row">
+            <span class="tag">Kafka</span><span class="tag">Spark Streaming</span><span class="tag">Delta Lake</span><span class="tag">IoT</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">TypeScript</span><span class="tag">R</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">Bash</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>AI & LLMs</h3>
+          <div class="tag-row">
+            <span class="tag">Prompt Engineering</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LlamaIndex</span><span class="tag">OpenAI API</span><span class="tag">Anthropic API</span><span class="tag">Multi-Agent Systems</span><span class="tag">MCP Servers</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Machine Learning & Deep Learning</h3>
+          <div class="tag-row">
+            <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Scikit-Learn</span><span class="tag">XGBoost</span><span class="tag">MLflow</span><span class="tag">HRNet</span><span class="tag">YOLOv5</span><span class="tag">CRNN</span><span class="tag">GNNs</span><span class="tag">TFT</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Computer Vision</h3>
+          <div class="tag-row">
+            <span class="tag">OpenCV</span><span class="tag">GANs</span><span class="tag">Pose Estimation</span><span class="tag">ALPR</span><span class="tag">CUDA</span><span class="tag">OpenPose</span><span class="tag">MMPose</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Cloud & Infrastructure</h3>
+          <div class="tag-row">
+            <span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">BigQuery</span><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Databricks</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Data Engineering</h3>
+          <div class="tag-row">
+            <span class="tag">Apache Kafka</span><span class="tag">Apache Spark</span><span class="tag">Airflow</span><span class="tag">Hive</span><span class="tag">Delta Lake</span><span class="tag">Hadoop</span><span class="tag">FastAPI</span><span class="tag">RESTful APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Databases & Analytics</h3>
+          <div class="tag-row">
+            <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Neo4j</span><span class="tag">Redis</span><span class="tag">MySQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Metabase</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Edge AI & Embedded Systems</h3>
+          <div class="tag-row">
+            <span class="tag">Raspberry Pi</span><span class="tag">NVIDIA Jetson</span><span class="tag">STM32</span><span class="tag">TinyML</span><span class="tag">OpenVINO</span><span class="tag">Edge Impulse</span><span class="tag">RTOS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <h3>Master of Science – Data Science</h3>
+            <p class="company">University of California San Diego</p>
+            <p class="date">Sep 2023 – Jun 2025 · San Diego, CA</p>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <h3>Bachelor of Engineering – Electronics & Instrumentation Engineering</h3>
+            <p class="company">Anna University</p>
+            <p class="date">Aug 2019 – Jun 2023 · Chennai, India</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="certs">
+        <h3>Certifications & Leadership</h3>
+        <div class="tag-row">
+          <span class="tag cert">Kaggle – Computer Vision</span>
+          <span class="tag cert">Feature Engineering</span>
+          <span class="tag cert">Data Visualization</span>
+          <span class="tag cert">AI Ethics</span>
+          <span class="tag cert">ML Explainability</span>
+          <span class="tag cert">Advanced SQL</span>
+        </div>
+        <p class="leadership">VP – Data Science Graduate Association &nbsp;·&nbsp; IEEE &nbsp;·&nbsp; ISA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-sub">I'm open to new opportunities, collaborations, and conversations about data, ML, and engineering.</p>
+      <div class="contact-links">
+        <a href="mailto:nsanjivi@ucsd.edu" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span>nsanjivi@ucsd.edu</span>
+        </a>
+        <a href="https://linkedin.com/in/nandita-sanjivi/" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">💼</span>
+          <span>linkedin.com/in/nandita-sanjivi</span>
+        </a>
+        <a href="https://github.com/nanditasanjivi" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">🐙</span>
+          <span>github.com/nanditasanjivi</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nandita Sanjivi · Built with HTML, CSS & ♥</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
